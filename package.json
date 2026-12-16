@@ -33,7 +33,7 @@
     ]
   },
   "dependencies": {
-    "@tailwindcss/vite": "^4.3.3",
+    "@tailwindcss/vite": "^4.3.5",
     "@vueuse/core": "^15.1.0",
     "eslint-plugin-prettier": "^5.5.7",
     "pinia": "^4.1.0",
